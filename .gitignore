@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Entorno y secretos
+.venv/
+.env
+.env.*
+*.env
+!.env.example
+
+# Datos (se excluyen todos; .gitignore no filtra por tamaño)
+data/raw/
+*.duckdb
+*.duckdb.wal
+*.parquet
